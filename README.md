@@ -15,3 +15,13 @@ Run `npm ci` and `npm run dev` to preview locally. Run `npm run build` to check 
 Design direction is inspired by [Keith Williams’s AI Career Atlas](https://keithwilliams.org/ai-career-research/) and its [repository](https://github.com/kaw393939/ai-career-research). The custom homepage and theme implement the design for this project’s own sources and evidence.
 
 [Open the website](https://sathvik-alla.github.io/is373-career-research/). Select a topic on the homepage to inspect its decision and open the detailed research.
+
+## Review 2 Build
+
+The [portfolio homepage](https://sathvik-alla.github.io/is373-career-research/#projects) presents an early-career backend target and case studies. The Amazon Leo posting informed the decision to lead with server-enforced roles and place implementation, contracts, and observed behavior together.
+
+### Build check
+
+On December 3, 2026, Codex ran the production VitePress build. It passed link validation and rendered the portfolio introduction, navigation, project sections, and employer rationale. The FastAPI case links to prior Studio 2 evidence. The RAG case study is marked in progress.
+
+Sathvik supplied the existing research and Studio 2 project context. Codex implemented the Build homepage and ran the build check.

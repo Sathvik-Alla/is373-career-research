@@ -74,11 +74,11 @@ for (const [page, title, headings] of groups) {
   write(page, `# ${title}\n\n${renderLinks(body, page)}\n`)
 }
 
-const pages = [{ text: 'Overview', link: '/overview' },
+const pages = [{ text: 'Portfolio', link: '/' }, { text: 'Overview', link: '/overview' },
   ...groups.map(([page, title]) => ({ text: title, link: '/' + page }))]
 
 export default defineConfig({
-  title: 'Career Research',
+  title: 'Sathvik Alla | Portfolio',
   description: "Sathvik Alla · Three employer postings, two career directions, and work evidence from FastAPI Studio 2.",
   base: '/is373-career-research/',
   srcDir: fileURLToPath(folder),
