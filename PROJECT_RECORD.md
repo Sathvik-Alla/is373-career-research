@@ -14,7 +14,7 @@ Checked December 5, 2026. [Hosted portfolio](https://sathvik-alla.github.io/is37
 - **Hosted keyboard.** Tab focused “Skip to content,” then Enter moved focus to the main content. The phone viewport override left the page at desktop width, so phone readability remains open.
 - **Group case study.** The hosted portfolio lacked a group section. The Review 3 branch adds my planning contribution and links to the group repository, README and issues. The [group repository](https://github.com/Sathvik-Alla/is373-linux-help-assistant) opened during this check.
 - **Local.** The production VitePress build passed with the added group case study and revised individual Access Guide links.
-- **CI.** The Review 3 workflow runs the same production build. See [Actions](https://github.com/Sathvik-Alla/is373-career-research/actions) for remote runs. The hosted observations above apply to the published Build version.
+- **CI.** The [Review checks run](https://github.com/Sathvik-Alla/is373-career-research/actions/runs/47573311203) passed on commit `217fc7b`. The hosted observations above apply to the published Build version.
 
 Sathvik supplied the research, project context and Studio 2 evidence. Codex updated the portfolio and performed these checks.
 
