@@ -20,9 +20,15 @@ A FastAPI application with member sign-up, login, logout, and server-enforced ro
 
 ### Animated Realms Access Guide
 
-**Case study in progress.** An individual retrieval-augmented generation project for questions about account and access rules. The demo is designed to expose the passage behind an answer so a reader can check it.
+An individual retrieval-augmented generation project for questions about account and access rules. I used five versioned demo notes so readers could compare each generated answer with its source passage. The checked example answers a member-access question with HTTP 403 and cites AR-01.
 
-[Access Guide site](https://sathvik-alla.github.io/is373-rag-research/) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
+[Open the Access Guide](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source for the checked answer](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
+
+### Linux Help Assistant
+
+Our IS373 group project explores a source-backed Linux help assistant. My planning work connected a disk-space question to the GNU Coreutils documentation and outlined how a reviewer could check the source. The repository records the team scope and contributor credits.
+
+[Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [Scope and contributions](https://github.com/Sathvik-Alla/is373-linux-help-assistant#readme) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
 
 ## How employer research shaped this portfolio
 
