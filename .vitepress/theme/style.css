@@ -158,6 +158,25 @@
   line-height: 1.4;
 }
 
+.vp-doc .portfolio-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.vp-doc .portfolio-contact-links li { margin: 0; }
+
+.vp-doc .portfolio-contact-links a {
+  display: inline-block;
+  padding: .55rem 1rem;
+  border: 1px solid var(--portfolio-accent);
+  border-radius: .5rem;
+  background: var(--vp-c-bg-soft);
+  font-weight: 700;
+}
+
 @media (max-width: 640px) {
   .portfolio-intro,
   .portfolio-cases { grid-template-columns: minmax(0, 1fr); }

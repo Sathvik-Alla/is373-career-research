@@ -64,6 +64,7 @@ function renderLinks(markdown, page) {
 mkdirSync(folder, { recursive: true })
 const write = (name, content) => writeFileSync(new URL(`${name}.md`, folder), content)
 write('index', readFileSync(new URL('../site-home.md', import.meta.url), 'utf8'))
+write('contact', readFileSync(new URL('../contact-page.md', import.meta.url), 'utf8'))
 const overview = source.split(/\r?\n### /, 1)[0].replace(/^# .+/, '# Overview')
 write('overview', renderLinks(overview, 'overview') + '\n\n[Combined Individual Plan](https://github.com/Sathvik-Alla/is373-career-research/blob/main/PROJECT_RECORD.md)\n')
 for (const [page, title, headings] of groups) {
