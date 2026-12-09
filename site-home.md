@@ -8,8 +8,11 @@ title: Sathvik Alla | Backend Engineering Portfolio
 import { withBase } from 'vitepress'
 </script>
 
-<div class="portfolio-intro">
+<div class="portfolio-page">
+<section class="portfolio-intro" aria-labelledby="sathvik-alla">
 <div>
+
+<p class="portfolio-eyebrow">NJIT · Information Technology</p>
 
 # Sathvik Alla
 
@@ -19,9 +22,14 @@ I’m an Information Technology student at NJIT targeting **early-career backend
 
 </div>
 <img :src="withBase('/sathvik-alla.jpg')" alt="Sathvik Alla" width="672" height="760" class="portfolio-portrait">
-</div>
+</section>
+
+<section class="portfolio-work" aria-labelledby="projects">
 
 ## Projects
+
+<div class="portfolio-cases">
+<article class="portfolio-case">
 
 ### Animated Realms Studio 2
 
@@ -31,6 +39,9 @@ This FastAPI app lets members sign up, sign in, and sign out. I checked whether 
 
 [Role implementation](https://github.com/Sathvik-Alla/my-app-studio/blob/main/app/features/roles.py) · [Authorization contracts](https://github.com/Sathvik-Alla/my-app-studio/blob/main/contracts/test_roles.py) · [My observations](https://github.com/Sathvik-Alla/my-app-studio/blob/main/LEARNING.md#app-003)
 
+</article>
+<article class="portfolio-case">
+
 ### Animated Realms Access Guide
 
 **IS373 individual project** · Backend skill: tracing answers to source data
@@ -38,6 +49,12 @@ This FastAPI app lets members sign up, sign in, and sign out. I checked whether 
 This guide answers questions about account and access rules from five versioned demo notes. I supplied the Studio 2 behavior used to scope the notes. Codex helped implement and check the import, retrieval, and browser model. In the checked release, the member-access question returned HTTP 403 from AR-01, and a billing-price question found no match. Keyword retrieval can miss paraphrases, and the app uses one passage per answer.
 
 [Open the Access Guide](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source for the checked answer](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
+
+</article>
+</div>
+</section>
+
+<section class="portfolio-group" aria-labelledby="linux-help-assistant">
 
 ## Linux Help Assistant
 
@@ -47,8 +64,12 @@ Our team is building a source-backed Linux help assistant. My planning contribut
 
 [Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [Scope and contributions](https://github.com/Sathvik-Alla/is373-linux-help-assistant#readme) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
 
+</section>
+
 ## How employer research shaped this portfolio
 
 The Amazon Leo early-career software development posting emphasized reliable services and technical documentation. I put the FastAPI authorization project first and placed the implementation, contract tests, and observed behavior together. A reviewer can follow one requirement from code to evidence. I chose short project summaries with direct links so readers can get to the evidence quickly.
 
 [Employer posting and research notes](employers.md) · [Portfolio design options](portfolio.md#layout-options) · [Portfolio checks and limits](checks.md)
+
+</div>
