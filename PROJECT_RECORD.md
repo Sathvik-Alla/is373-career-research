@@ -38,7 +38,7 @@ Sathvik supplied the research, project context and Studio 2 evidence. Codex upda
 
 ### RAG Review 4
 
-[Hosted app](https://sathvik-alla.github.io/is373-rag-research/app.html) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research) · [Source manifest](https://sathvik-alla.github.io/is373-rag-research/sources.html#source-manifest) · [RAG issues](https://github.com/Sathvik-Alla/is373-rag-research/issues) · [Hosted evaluation](https://sathvik-alla.github.io/is373-rag-research/evaluation.html)
+[Review 4 RAG evidence and peer-test questions](https://github.com/Sathvik-Alla/is373-rag-research/blob/codex/review-4-improve/README.md#review-4-improve) · [Review 4 code](https://github.com/Sathvik-Alla/is373-rag-research/tree/codex/review-4-improve) · [Hosted app](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source manifest](https://sathvik-alla.github.io/is373-rag-research/sources.html#source-manifest) · [RAG issues](https://github.com/Sathvik-Alla/is373-rag-research/issues) · [Hosted evaluation](https://sathvik-alla.github.io/is373-rag-research/evaluation.html)
 
 The Review 4 preview addresses the earlier off-passage answer by checking whether the model's output appears in the retrieved passage. The local release check covers the recorded failure, a valid excerpt, and the no-match question. The hosted app link points to the existing deployment.
 
