@@ -4,29 +4,46 @@ sidebar: false
 title: Sathvik Alla | Backend Engineering Portfolio
 ---
 
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
+<div class="portfolio-intro">
+<div>
+
 # Sathvik Alla
 
 I’m an Information Technology student at NJIT targeting **early-career backend software engineering** roles. My projects focus on building APIs, enforcing access rules on the server, and making system behavior easy to verify.
 
-[Projects](#projects) · [Career research](employers.md) · [GitHub](https://github.com/Sathvik-Alla) · [LinkedIn](https://www.linkedin.com/in/sathvik-alla2)
+[Projects](#projects) · [Group project](#linux-help-assistant) · [Career research](employers.md) · [GitHub](https://github.com/Sathvik-Alla) · [LinkedIn](https://www.linkedin.com/in/sathvik-alla2)
+
+</div>
+<img :src="withBase('/sathvik-alla.jpg')" alt="Sathvik Alla" width="672" height="760" class="portfolio-portrait">
+</div>
 
 ## Projects
 
 ### Animated Realms Studio 2
 
-A FastAPI application with member sign-up, login, logout, and server-enforced roles. My Studio 2 record documents my predictions, browser observations, and interpretation of how an existing session behaved after its role changed.
+**IS117** · Backend skill: server-side authorization
+
+This FastAPI app lets members sign up, sign in, and sign out. I checked whether changing a user's role would take effect for a session that was already signed in. The Studio 2 checks recorded HTTP 401 for a signed-out visitor, 403 for a signed-in member, and 200 for an administrator. I recorded my predictions, browser observations, and interpretation of the same-session role change. AI helped with implementation and automated checks.
 
 [Role implementation](https://github.com/Sathvik-Alla/my-app-studio/blob/main/app/features/roles.py) · [Authorization contracts](https://github.com/Sathvik-Alla/my-app-studio/blob/main/contracts/test_roles.py) · [My observations](https://github.com/Sathvik-Alla/my-app-studio/blob/main/LEARNING.md#app-003)
 
 ### Animated Realms Access Guide
 
-An individual retrieval-augmented generation project for questions about account and access rules. I used five versioned demo notes so readers could compare each generated answer with its source passage. The checked example answers a member-access question with HTTP 403 and cites AR-01.
+**IS373 individual project** · Backend skill: tracing answers to source data
+
+This guide answers questions about account and access rules from five versioned demo notes. I supplied the Studio 2 behavior used to scope the notes. Codex helped implement and check the import, retrieval, and browser model. In the checked release, the member-access question returned HTTP 403 from AR-01, and a billing-price question found no match. Keyword retrieval can miss paraphrases, and the app uses one passage per answer.
 
 [Open the Access Guide](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source for the checked answer](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
 
-### Linux Help Assistant
+## Linux Help Assistant
 
-Our IS373 group project explores a source-backed Linux help assistant. My planning work connected a disk-space question to the GNU Coreutils documentation and outlined how a reviewer could check the source. The repository records the team scope and contributor credits.
+**IS373 group project**
+
+Our team is building a source-backed Linux help assistant. My planning contribution connected a disk-space question to the GNU Coreutils documentation and outlined how a reviewer could check the source. The group repository records the team scope and contributor credits.
 
 [Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [Scope and contributions](https://github.com/Sathvik-Alla/is373-linux-help-assistant#readme) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
 

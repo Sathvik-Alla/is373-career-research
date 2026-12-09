@@ -54,3 +54,20 @@
 @media(max-width:760px) { .research-home { padding-inline: 24px; }.research-hero { grid-template-columns: 1fr; padding-block: 40px; }.evidence-map { max-width: 560px; width: 100%; }.section-heading { display: block; }.section-heading > p { max-width: none; margin-top: 16px; }.next-step { grid-template-columns: 1fr; gap: 25px; padding: 28px; } }
 @media(max-width:420px) { .choice-grid { grid-template-columns: 1fr; }.map-grid { column-gap: 18px; }.map-node { padding-inline: 8px; }.map-center { width: 120px; height: 120px; }.research-home h1 { font-size: 2.8rem; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+.portfolio-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 30%);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 3rem);
+}
+
+.portfolio-portrait {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 580px) {
+  .portfolio-intro { grid-template-columns: minmax(0, 1fr); }
+  .portfolio-portrait { width: min(100%, 220px); }
+}
