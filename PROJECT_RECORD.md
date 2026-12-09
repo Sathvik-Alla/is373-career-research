@@ -24,7 +24,11 @@ In the Codex audit, the Linux Help Assistant case study described Sathvik’s pl
 
 On December 8, the production build passed. Codex verified that the [live Linux Help Assistant section](https://sathvik-alla.github.io/is373-career-research/#linux-help-assistant) now links directly to the [team Contributors section](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors), which credits Sathvik with retrieval research, source verification, and accessibility.
 
-**Classmate test pending.** Ask a classmate to name the target role, open one artifact proving a skill, and find Sathvik’s group contribution. Record the issue they observe, the resulting fix, and what they find on the same tasks during the retry.
+#### Portfolio classmate review
+
+Jakai Fenner reported on Discord that the portfolio targets early-career backend software engineering and pointed to Animated Realms Studio 2. His reply did not name a specific skill or artifact, and did not cover the group contribution. The follow-up change labels server-side authorization beside a direct link to the visitor, member, and admin access tests. The production build passed. [Follow-up fix](https://github.com/Sathvik-Alla/is373-career-research/commit/d38c738f8764bb79d388b6a70a31a99f1570c84b)
+
+**Classmate retry pending.** Ask Jakai to name the role, identify a skill, and say which artifact he opened to verify it. Ask him to point to Sathvik’s group contribution as well.
 
 ### Portfolio Checked Release
 
@@ -54,7 +58,9 @@ Sathvik supplied the research, project context and Studio 2 evidence. Codex upda
 
 [Audit issue](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-observed-issue) · [Fix commit](https://github.com/Sathvik-Alla/is373-rag-research/commit/84b129330fe6e3cb4f265c78c32c998aa9bba4d7) · [Technical retry](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-technical-retry)
 
-**Classmate test pending.** Use the two questions in the RAG repository’s Review 4 README section. Record the app version, passage ID or absence, displayed answer or status, and what the classmate understood. Link their issue, the resulting fix, and the retry with the exact same questions.
+Jakai Fenner reported the three status codes from the access passage (member 403, signed-out visitor 401, administrator 200) and the no-match message for the billing question. His reply did not identify a chunk ID or distinguish the source passage from a generated answer excerpt. The follow-up labels the source passage and tells readers to look for the role or action from their question when there is no verified excerpt. [Classmate feedback and follow-up](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-classmate-review) · [Follow-up fix](https://github.com/Sathvik-Alla/is373-rag-research/commit/2346fd372dd775c6addedbf2207723713900a25c)
+
+**Classmate retry pending.** Ask Jakai to run the same two questions and report the source or lack of a source, the answer or status, and the specific result for the signed-in member.
 
 ### RAG Checked Release
 
