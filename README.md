@@ -25,3 +25,8 @@ The [portfolio homepage](https://sathvik-alla.github.io/is373-career-research/#p
 On December 3, 2026, Codex ran the production VitePress build. It passed link validation and rendered the portfolio introduction, navigation, project sections, and employer rationale. The FastAPI case links to prior Studio 2 evidence. The RAG case study is marked in progress.
 
 Sathvik supplied the existing research and Studio 2 project context. Codex implemented the Build homepage and ran the build check.
+
+
+## Final Products
+
+[Final submission page](https://sathvik-alla.github.io/is373-career-research/final-products.html) · [Portfolio article](https://sathvik-alla.github.io/is373-career-research/portfolio-article.html) · [RAG article](https://sathvik-alla.github.io/is373-career-research/rag-article.html). These new pages become public after the final-products changes merge and deploy. Peer-authored GitHub issue links and a fresh live model demonstration remain outstanding. The RAG release uses keyword retrieval, not vector or graph storage.

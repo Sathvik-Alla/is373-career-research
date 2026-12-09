@@ -65,6 +65,9 @@ mkdirSync(folder, { recursive: true })
 const write = (name, content) => writeFileSync(new URL(`${name}.md`, folder), content)
 write('index', readFileSync(new URL('../site-home.md', import.meta.url), 'utf8'))
 write('contact', readFileSync(new URL('../contact-page.md', import.meta.url), 'utf8'))
+for (const page of ['final-products', 'portfolio-article', 'rag-article']) {
+  write(page, readFileSync(new URL(`../${page}-page.md`, import.meta.url), 'utf8'))
+}
 const overview = source.split(/\r?\n### /, 1)[0].replace(/^# .+/, '# Overview')
 write('overview', renderLinks(overview, 'overview') + '\n\n[Combined Individual Plan](https://github.com/Sathvik-Alla/is373-career-research/blob/main/PROJECT_RECORD.md)\n')
 for (const [page, title, headings] of groups) {
@@ -79,6 +82,7 @@ const pages = [{ text: 'Portfolio', link: '/' }, { text: 'Overview', link: '/ove
   ...groups.map(([page, title]) => ({ text: title, link: '/' + page }))]
 
 const homepageNav = [
+  { text: 'Final Products', link: '/final-products' },
   { text: 'About', link: '/#about' },
   { text: 'Projects', link: '/#projects' },
   { text: 'Group Work', link: '/#linux-help-assistant' },
