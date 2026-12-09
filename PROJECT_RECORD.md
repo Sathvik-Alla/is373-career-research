@@ -6,6 +6,14 @@ This individual project record links the Review 4 evidence for both projects and
 
 ## 1. Portfolio + career research
 
+### Final portfolio project corrections — December 9, 2026
+
+Corrected the Studio 2 course label to IS373 and added the separate [IS117 Animated Realms website](https://sathvik-alla.github.io/Project4/) with its [Project4 repository](https://github.com/Sathvik-Alla/Project4). Earlier text below describing Studio 2 as IS117 is a historical labeling error, corrected by this update.
+
+The Linux Help Assistant card now opens the [hosted guide](https://sathvik-alla.github.io/is373-linux-help-assistant/) and links the [Review 3 checked-release record](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review3/checked-release/CHECKED-RELEASE.md). It describes my four recorded hosted checks and the path-specific change from Jakai's Issue #1. The static hosted guide and separate local FastAPI/Chroma prototype are identified separately.
+
+Codex opened the Linux demo and verified the available-space example returns GNU-DF:v1, `df -h ~/Downloads` and the Avail explanation. The IS117 homepage and Anime route also opened. These are new technical checks, separate from the earlier human retests.
+
 ### Portfolio Review 4
 
 [Hosted portfolio](https://sathvik-alla.github.io/is373-career-research/) · [Portfolio source](site-home.md) · [Employer sources](research.md#employer-postings) · [Portfolio checks](research.md#portfolio-actual-checks) · [Portfolio issues](https://github.com/Sathvik-Alla/is373-career-research/issues)
