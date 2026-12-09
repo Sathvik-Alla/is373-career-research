@@ -18,7 +18,7 @@ import { withBase } from 'vitepress'
 
 I’m an Information Technology student at NJIT targeting **early-career backend software engineering** roles. My projects focus on building APIs, enforcing access rules on the server, and making system behavior easy to verify.
 
-[View my projects](#projects) · <a :href="withBase('/Sathvik_Alla_Resume.pdf')">View résumé (PDF)</a>
+[Final products and project articles](final-products.md) · [View my projects](#projects) · <a :href="withBase('/Sathvik_Alla_Resume.pdf')">View résumé (PDF)</a>
 
 </div>
 <img :src="withBase('/sathvik-alla.jpg')" alt="Sathvik Alla" width="672" height="760" class="portfolio-portrait">
