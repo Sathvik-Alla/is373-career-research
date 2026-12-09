@@ -37,7 +37,7 @@ I’m an Information Technology student at NJIT targeting **early-career backend
 
 This FastAPI app lets members sign up, sign in, and sign out. I checked whether changing a user's role would take effect for a session that was already signed in. The Studio 2 checks recorded HTTP 401 for a signed-out visitor, 403 for a signed-in member, and 200 for an administrator. I recorded my predictions, browser observations, and interpretation of the same-session role change. AI helped with implementation and automated checks.
 
-[Role implementation](https://github.com/Sathvik-Alla/my-app-studio/blob/main/app/features/roles.py) · [Authorization contracts](https://github.com/Sathvik-Alla/my-app-studio/blob/main/contracts/test_roles.py) · [My observations](https://github.com/Sathvik-Alla/my-app-studio/blob/main/LEARNING.md#app-003)
+**Evidence of server-side authorization:** [See the tests for visitor, member, and admin access](https://github.com/Sathvik-Alla/my-app-studio/blob/main/contracts/test_roles.py) · [Role implementation](https://github.com/Sathvik-Alla/my-app-studio/blob/main/app/features/roles.py) · [My observations](https://github.com/Sathvik-Alla/my-app-studio/blob/main/LEARNING.md#app-003)
 
 </article>
 <article class="portfolio-case">
