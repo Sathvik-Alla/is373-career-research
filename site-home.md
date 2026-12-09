@@ -33,7 +33,7 @@ I’m an Information Technology student at NJIT targeting **early-career backend
 
 ### Animated Realms Studio 2
 
-**IS117** · Backend skill: server-side authorization
+**IS373 Studio 2** · Backend skill: server-side authorization
 
 This FastAPI app lets members sign up, sign in, and sign out. I checked whether changing a user's role would take effect for a session that was already signed in. The Studio 2 checks recorded HTTP 401 for a signed-out visitor, 403 for a signed-in member, and 200 for an administrator. I recorded my predictions, browser observations, and interpretation of the same-session role change. AI helped with implementation and automated checks.
 
@@ -51,6 +51,17 @@ This guide answers questions about account and access rules from five versioned 
 [Open the Access Guide](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source for the checked answer](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
 
 </article>
+<article class="portfolio-case">
+
+### Animated Realms — IS117 Website
+
+**IS117 Project4** · Frontend skill: HTML, CSS and Bootstrap page layout
+
+I built a multi-page website for browsing anime, cartoons and comics. The homepage uses category cards and image carousels, with navigation to the topic and contact pages. This is the original IS117 website; the FastAPI account and role app above is a separate IS373 Studio 2 project.
+
+[Open Animated Realms website](https://sathvik-alla.github.io/Project4/) · [IS117 Project4 code](https://github.com/Sathvik-Alla/Project4)
+
+</article>
 </div>
 </section>
 
@@ -60,9 +71,13 @@ This guide answers questions about account and access rules from five versioned 
 
 **IS373 group project**
 
-Our team is building a source-backed Linux help assistant. My planning contribution connected a disk-space question to the GNU Coreutils documentation and outlined how a reviewer could check the source. The group repository records the team scope and contributor credits.
+Our team built a public guide for beginner Ubuntu disk-space questions. It distinguishes available filesystem space (`df -h ~/Downloads`, read **Avail**) from folder usage (`du -sh ~/Downloads`). The hosted guide retrieves two reviewed notes with phrase rules and GNU citations; it displays fixed explanations and does not execute commands or generate model answers.
 
-[Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [My contribution in the team record](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
+My contribution included retrieval research, directing publication, source-verification and accessibility work, and four recorded browser checks: available space, folder usage, the DF/DU comparison, and an unsupported file-search question. The checked-release record separates my observations, Jakai's feedback and prototype work, and Codex's implementation assistance.
+
+**Change and check:** Jakai's Issue #1 raised ambiguity about which filesystem row to read. The guide uses the Downloads path and names **Avail**. My recorded retest confirmed the path-specific output, both commands in the comparison, and no matching source for file search. The separate FastAPI/Chroma prototype supplies local import and persistence evidence; it is not the hosted guide.
+
+[Open Linux Help Assistant](https://sathvik-alla.github.io/is373-linux-help-assistant/) · [Checked-release source](https://github.com/Sathvik-Alla/is373-linux-help-assistant/tree/review3/checked-release) · [My contributions and teammate checks](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review3/checked-release/CHECKED-RELEASE.md#contributions-and-teammate-checks) · [My recorded hosted retest](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/review3/checked-release/README.md#sathviks-hosted-retest) · [Peer feedback: Issue #1](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues/1)
 
 </section>
 
