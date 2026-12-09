@@ -6,6 +6,7 @@ title: Sathvik Alla | Backend Engineering Portfolio
 
 <script setup>
 import { withBase } from 'vitepress'
+import PortfolioContact from '../.vitepress/theme/PortfolioContact.vue'
 </script>
 
 <div class="portfolio-page">
@@ -85,6 +86,8 @@ The Amazon Leo early-career software development posting emphasized reliable ser
 <section class="portfolio-contact" aria-labelledby="contact">
 
 ## Contact
+
+<PortfolioContact />
 
 [GitHub](https://github.com/Sathvik-Alla) · [LinkedIn](https://www.linkedin.com/in/sathvik-alla2)
 
