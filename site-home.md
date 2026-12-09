@@ -86,6 +86,10 @@ The Amazon Leo early-career software development posting emphasized reliable ser
 
 ## Contact
 
+If you’d like to talk about a backend engineering opportunity, collaborate on a project, or ask about my work, I’d be glad to hear from you.
+
+Message me on LinkedIn to connect, or use the contact form to open an email draft. You can also browse my code and project repositories on GitHub.
+
 <ul class="portfolio-contact-links">
   <li><a href="https://www.linkedin.com/in/sathvik-alla2">LinkedIn</a></li>
   <li><a href="https://github.com/Sathvik-Alla">GitHub</a></li>
