@@ -54,3 +54,79 @@
 @media(max-width:760px) { .research-home { padding-inline: 24px; }.research-hero { grid-template-columns: 1fr; padding-block: 40px; }.evidence-map { max-width: 560px; width: 100%; }.section-heading { display: block; }.section-heading > p { max-width: none; margin-top: 16px; }.next-step { grid-template-columns: 1fr; gap: 25px; padding: 28px; } }
 @media(max-width:420px) { .choice-grid { grid-template-columns: 1fr; }.map-grid { column-gap: 18px; }.map-node { padding-inline: 8px; }.map-center { width: 120px; height: 120px; }.research-home h1 { font-size: 2.8rem; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+.portfolio-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 31%);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 3rem);
+  padding: clamp(1.5rem, 5vw, 3.75rem);
+  background: #192d29;
+  color: #faf0df;
+  border-radius: 2px 2rem 2px 2rem;
+}
+
+.portfolio-page {
+  --portfolio-accent: #865036;
+}
+
+.dark .portfolio-page { --portfolio-accent: #e7ac85; }
+
+.portfolio-intro h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+
+.portfolio-intro a { color: #ffd0a7; }
+.portfolio-intro a:hover { color: #fff4e4; }
+.portfolio-intro strong { color: inherit; }
+
+.portfolio-eyebrow {
+  color: #f8b88b;
+  font-size: .77rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.portfolio-portrait {
+  width: 100%;
+  height: auto;
+  border: 2px solid #f4c19b;
+  border-radius: 45% 45% 6px 6px;
+  box-shadow: .6rem .6rem 0 #7c4a35;
+}
+
+.portfolio-work > h2,
+.portfolio-group > h2 { border-top: 0; }
+
+.portfolio-cases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.portfolio-case {
+  padding: 1.25rem;
+  border: 1px solid var(--vp-c-divider);
+  border-top: 3px solid var(--portfolio-accent);
+  background: var(--vp-c-bg-soft);
+}
+
+.portfolio-case h3,
+.portfolio-group h2 { margin-top: 0; }
+
+.portfolio-group {
+  margin-block: 2.5rem;
+  padding: 1.25rem 1.5rem;
+  border-inline-start: 4px solid var(--portfolio-accent);
+  background: var(--vp-c-bg-soft);
+}
+
+@media (max-width: 640px) {
+  .portfolio-intro,
+  .portfolio-cases { grid-template-columns: minmax(0, 1fr); }
+  .portfolio-portrait { width: min(100%, 220px); }
+}

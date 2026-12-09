@@ -82,6 +82,7 @@ export default defineConfig({
   description: "Sathvik Alla · Three employer postings, two career directions, and work evidence from FastAPI Studio 2.",
   base: '/is373-career-research/',
   srcDir: fileURLToPath(folder),
+  vite: { publicDir: fileURLToPath(new URL('../public/', import.meta.url)) },
   outDir: '.vitepress/dist',
   themeConfig: {
     nav: pages,
