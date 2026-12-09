@@ -28,7 +28,7 @@ On December 8, the production build passed. Codex verified that the [live Linux 
 
 Jakai Fenner reported on Discord that the portfolio targets early-career backend software engineering and pointed to Animated Realms Studio 2. His reply did not name a specific skill or artifact, and did not cover the group contribution. The follow-up change labels server-side authorization beside a direct link to the visitor, member, and admin access tests. The production build passed. [Follow-up fix](https://github.com/Sathvik-Alla/is373-career-research/commit/d38c738f8764bb79d388b6a70a31a99f1570c84b)
 
-**Classmate retry pending.** Ask Jakai to name the role, identify a skill, and say which artifact he opened to verify it. Ask him to point to Sathvik’s group contribution as well.
+**Classmate retry.** After the update, Jakai reported that he found server access control as a specific skill and identified the [role-permission tests](https://github.com/Sathvik-Alla/my-app-studio/blob/main/contracts/test_roles.py) as its evidence. His first pass identified the target role and project; the retry identified the skill and evidence link. His reply did not describe a retry of the group-contribution lookup.
 
 ### Portfolio Checked Release
 
@@ -60,7 +60,7 @@ Sathvik supplied the research, project context and Studio 2 evidence. Codex upda
 
 Jakai Fenner reported the three status codes from the access passage (member 403, signed-out visitor 401, administrator 200) and the no-match message for the billing question. His reply did not identify a chunk ID or distinguish the source passage from a generated answer excerpt. The follow-up labels the source passage and tells readers to look for the role or action from their question when there is no verified excerpt. [Classmate feedback and follow-up](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-classmate-review) · [Follow-up fix](https://github.com/Sathvik-Alla/is373-rag-research/commit/2346fd372dd775c6addedbf2207723713900a25c)
 
-**Classmate retry pending.** Ask Jakai to run the same two questions and report the source or lack of a source, the answer or status, and the specific result for the signed-in member.
+**Classmate retry details pending.** Jakai confirmed he tried both updated sites. His follow-up described the portfolio result. The source and answer or status he saw for each RAG question have not been reported yet.
 
 ### RAG Checked Release
 
