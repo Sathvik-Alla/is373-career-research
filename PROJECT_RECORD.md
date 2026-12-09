@@ -60,7 +60,7 @@ Sathvik supplied the research, project context and Studio 2 evidence. Codex upda
 
 Jakai Fenner reported the three status codes from the access passage (member 403, signed-out visitor 401, administrator 200) and the no-match message for the billing question. His reply did not identify a chunk ID or distinguish the source passage from a generated answer excerpt. The follow-up labels the source passage and tells readers to look for the role or action from their question when there is no verified excerpt. [Classmate feedback and follow-up](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-classmate-review) · [Follow-up fix](https://github.com/Sathvik-Alla/is373-rag-research/commit/2346fd372dd775c6addedbf2207723713900a25c)
 
-**Classmate retry details pending.** Jakai confirmed he tried both updated sites. His follow-up described the portfolio result. The source and answer or status he saw for each RAG question have not been reported yet.
+**Classmate retry, partial result.** Jakai reported that the updated RAG app displayed “I couldn’t find an answer in the imported notes. No passage matched enough question terms.” He did not identify which question produced the message or report the other question’s result. The no-match message is expected for the billing question; it would be a retrieval miss for the signed-in member question.
 
 ### RAG Checked Release
 
