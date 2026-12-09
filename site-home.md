@@ -62,7 +62,7 @@ This guide answers questions about account and access rules from five versioned 
 
 Our team is building a source-backed Linux help assistant. My planning contribution connected a disk-space question to the GNU Coreutils documentation and outlined how a reviewer could check the source. The group repository records the team scope and contributor credits.
 
-[Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [Scope and contributions](https://github.com/Sathvik-Alla/is373-linux-help-assistant#readme) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
+[Group project](https://github.com/Sathvik-Alla/is373-linux-help-assistant) · [My contribution in the team record](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors) · [Group issues](https://github.com/Sathvik-Alla/is373-linux-help-assistant/issues)
 
 </section>
 
