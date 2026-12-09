@@ -22,7 +22,7 @@ In the Codex audit, the Linux Help Assistant case study described Sathvik’s pl
 
 #### Portfolio technical retry
 
-On December 8, the production build passed and its generated HTML linked directly to the [team Contributors section](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors). Codex verified that section attributes retrieval research, source verification, and accessibility to Sathvik.
+On December 8, the production build passed. Codex verified that the [live Linux Help Assistant section](https://sathvik-alla.github.io/is373-career-research/#linux-help-assistant) now links directly to the [team Contributors section](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors), which credits Sathvik with retrieval research, source verification, and accessibility.
 
 **Classmate test pending.** Ask a classmate to name the target role, open one artifact proving a skill, and find Sathvik’s group contribution. Record the issue they observe, the resulting fix, and what they find on the same tasks during the retry.
 
