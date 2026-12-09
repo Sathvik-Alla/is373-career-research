@@ -77,6 +77,14 @@ for (const [page, title, headings] of groups) {
 const pages = [{ text: 'Portfolio', link: '/' }, { text: 'Overview', link: '/overview' },
   ...groups.map(([page, title]) => ({ text: title, link: '/' + page }))]
 
+const homepageNav = [
+  { text: 'About', link: '/#about' },
+  { text: 'Projects', link: '/#projects' },
+  { text: 'Group Work', link: '/#linux-help-assistant' },
+  { text: 'Research', link: '/#how-employer-research-shaped-this-portfolio' },
+  { text: 'Contact', link: '/#contact' },
+]
+
 export default defineConfig({
   title: 'Sathvik Alla | Portfolio',
   description: "Sathvik Alla · Three employer postings, two career directions, and work evidence from FastAPI Studio 2.",
@@ -85,7 +93,7 @@ export default defineConfig({
   vite: { publicDir: fileURLToPath(new URL('../public/', import.meta.url)) },
   outDir: '.vitepress/dist',
   themeConfig: {
-    nav: pages,
+    nav: homepageNav,
     sidebar: [{ text: 'Career Research', items: pages }],
     outline: [2, 3],
     search: { provider: 'local' },

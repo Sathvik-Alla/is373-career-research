@@ -9,7 +9,7 @@ import { withBase } from 'vitepress'
 </script>
 
 <div class="portfolio-page">
-<section class="portfolio-intro" aria-labelledby="sathvik-alla">
+<section id="about" class="portfolio-intro" aria-labelledby="sathvik-alla">
 <div>
 
 <p class="portfolio-eyebrow">NJIT · Information Technology</p>
@@ -18,7 +18,7 @@ import { withBase } from 'vitepress'
 
 I’m an Information Technology student at NJIT targeting **early-career backend software engineering** roles. My projects focus on building APIs, enforcing access rules on the server, and making system behavior easy to verify.
 
-[Projects](#projects) · [Group project](#linux-help-assistant) · [Career research](employers.md) · [GitHub](https://github.com/Sathvik-Alla) · [LinkedIn](https://www.linkedin.com/in/sathvik-alla2)
+[View my projects](#projects)
 
 </div>
 <img :src="withBase('/sathvik-alla.jpg')" alt="Sathvik Alla" width="672" height="760" class="portfolio-portrait">
@@ -66,10 +66,28 @@ Our team is building a source-backed Linux help assistant. My planning contribut
 
 </section>
 
+<section class="portfolio-research" aria-labelledby="how-employer-research-shaped-this-portfolio">
+
 ## How employer research shaped this portfolio
 
 The Amazon Leo early-career software development posting emphasized reliable services and technical documentation. I put the FastAPI authorization project first and placed the implementation, contract tests, and observed behavior together. A reviewer can follow one requirement from code to evidence. I chose short project summaries with direct links so readers can get to the evidence quickly.
 
-[Employer posting and research notes](employers.md) · [Portfolio design options](portfolio.md#layout-options) · [Portfolio checks and limits](checks.md)
+<ul class="portfolio-research-links">
+  <li><a :href="withBase('/overview.html')"><strong>Overview</strong><span>Research question and project record</span></a></li>
+  <li><a :href="withBase('/employers.html')"><strong>Employer postings</strong><span>Role requirements and eligibility</span></a></li>
+  <li><a :href="withBase('/directions.html')"><strong>Career directions</strong><span>Backend engineering and forward-deployed engineering</span></a></li>
+  <li><a :href="withBase('/portfolio.html')"><strong>Portfolio plan</strong><span>Skill evidence and layout decisions</span></a></li>
+  <li><a :href="withBase('/checks.html')"><strong>Checks and rubric</strong><span>Observed results and evidence limits</span></a></li>
+</ul>
+
+</section>
+
+<section class="portfolio-contact" aria-labelledby="contact">
+
+## Contact
+
+[GitHub](https://github.com/Sathvik-Alla) · [LinkedIn](https://www.linkedin.com/in/sathvik-alla2)
+
+</section>
 
 </div>

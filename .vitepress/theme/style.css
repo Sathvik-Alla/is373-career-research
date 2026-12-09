@@ -125,6 +125,39 @@
   background: var(--vp-c-bg-soft);
 }
 
+.portfolio-intro[id] { scroll-margin-top: calc(var(--vp-nav-height) + 1rem); }
+
+.vp-doc .portfolio-research-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  gap: .75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.vp-doc .portfolio-research-links li { margin: 0; }
+.vp-doc .portfolio-research-links a {
+  display: grid;
+  gap: .25rem;
+  height: 100%;
+  padding: .85rem 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: .5rem;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none;
+}
+
+.vp-doc .portfolio-research-links a:is(:hover, :focus-visible) {
+  border-color: var(--portfolio-accent);
+  text-decoration: underline;
+}
+
+.portfolio-research-links span {
+  color: var(--vp-c-text-2);
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
 @media (max-width: 640px) {
   .portfolio-intro,
   .portfolio-cases { grid-template-columns: minmax(0, 1fr); }
