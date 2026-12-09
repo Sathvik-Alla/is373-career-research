@@ -1,8 +1,8 @@
 # IS373 Individual Project Record
 
-Sathvik Alla · Due November 17, 2026, 1 p.m. Eastern · [Canvas assignment](https://njit.instructure.com/courses/70733/assignments/769188) · [Workshop guide](https://keithwilliams.org/is373-studio/templates/project-record.html#research-review-index)
+Sathvik Alla · Review 4 Improve · Due Thursday, December 10, 2026, at 11:59 p.m. Eastern · [Canvas assignment](https://njit.instructure.com/courses/70733/assignments/769194) · [Workshop guide](https://keithwilliams.org/is373-studio/templates/project-record.html#research-review-index)
 
-This index is the evolving Individual Plan record. Each research repo contains its detailed evidence.
+This individual project record links the Review 4 evidence for both projects and preserves the earlier checkpoints below.
 
 ## 1. Portfolio + career research
 
@@ -10,11 +10,21 @@ This index is the evolving Individual Plan record. Each research repo contains i
 
 [Hosted portfolio](https://sathvik-alla.github.io/is373-career-research/) · [Portfolio source](site-home.md) · [Employer sources](research.md#employer-postings) · [Portfolio checks](research.md#portfolio-actual-checks) · [Portfolio issues](https://github.com/Sathvik-Alla/is373-career-research/issues)
 
-The Review 4 preview places Sathvik's photo beside the introduction, names the backend skill in each case study, and gives the IS373 Linux Help Assistant its own section with Sathvik's planning contribution. Animated Realms Studio 2 is labeled IS117 and links directly to the role code, tests, and learner observations. The individual Access Guide case study links its checked answer, source, and code. Sathvik supplied the project and course context, photo, and prior Studio 2 evidence. Codex edited the preview and ran the build checks.
+The published Review 4 portfolio places Sathvik's photo beside the introduction, names the backend skill in each case study, and gives the IS373 Linux Help Assistant its own section with Sathvik's planning contribution. Animated Realms Studio 2 is labeled IS117 and links directly to the role code, tests, and learner observations. The individual Access Guide case study links its checked answer, source, and code. Sathvik supplied the project and course context, photo, and prior Studio 2 evidence. Codex edited the portfolio and ran the build checks.
 
-**Local check, December 8, 2026.** The VitePress production build passed. The generated homepage contains the portrait with alternative text, the IS117 course label, and a link to the separate Linux Help Assistant heading. The production build includes the portrait file. Hosted and classmate checks for this version are pending.
+**Local and hosted checks, December 8, 2026.** The VitePress production build passed. The generated homepage includes the portrait with alternative text, and the hosted audit confirmed the portrait loads and the case evidence and Linux Help Assistant section are visible.
 
-**Classmate test pending.** Start from the Review 3 portfolio. Ask the classmate which job Sathvik is targeting, then ask them to find one relevant skill and open the work that proves it. Ask them to point to Sathvik's contribution to the Linux Help Assistant. Record where they looked and what they found without prompting. Record the peer issue and link the specific fix. Repeat the same tasks from the Review 4 preview and capture the result. If the peer identifies a different problem, make and verify a change that addresses it.
+[Audit issue](#portfolio-observed-issue) · [Fix commit](https://github.com/Sathvik-Alla/is373-career-research/commit/b513b7ee3488a3d7a5cd9c425d50e96ad765b953) · [Technical retry](#portfolio-technical-retry)
+
+#### Portfolio observed issue
+
+In the Codex audit, the Linux Help Assistant case study described Sathvik’s planning contribution but sent readers to the top of the team README for proof. The fix links directly to the Contributors section from the project card.
+
+#### Portfolio technical retry
+
+On December 8, the production build passed and its generated HTML linked directly to the [team Contributors section](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/README.md#contributors). Codex verified that section attributes retrieval research, source verification, and accessibility to Sathvik.
+
+**Classmate test pending.** Ask a classmate to name the target role, open one artifact proving a skill, and find Sathvik’s group contribution. Record the issue they observe, the resulting fix, and what they find on the same tasks during the retry.
 
 ### Portfolio Checked Release
 
@@ -40,11 +50,11 @@ Sathvik supplied the research, project context and Studio 2 evidence. Codex upda
 
 ### RAG Review 4
 
-[Review 4 RAG evidence and peer-test questions](https://github.com/Sathvik-Alla/is373-rag-research/blob/codex/review-4-improve/README.md#review-4-improve) · [Review 4 code](https://github.com/Sathvik-Alla/is373-rag-research/tree/codex/review-4-improve) · [Hosted app](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source manifest](https://sathvik-alla.github.io/is373-rag-research/sources.html#source-manifest) · [RAG issues](https://github.com/Sathvik-Alla/is373-rag-research/issues) · [Hosted evaluation](https://sathvik-alla.github.io/is373-rag-research/evaluation.html)
+[Review 4 RAG evidence and peer-test questions](https://github.com/Sathvik-Alla/is373-rag-research/blob/main/README.md#review-4-improve) · [Current code](https://github.com/Sathvik-Alla/is373-rag-research/tree/main) · [Hosted app](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source manifest](https://sathvik-alla.github.io/is373-rag-research/sources.html#source-manifest) · [RAG issues](https://github.com/Sathvik-Alla/is373-rag-research/issues) · [Hosted Review 4 evaluation](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#review-4-diagnostic-evaluation)
 
-The Review 4 preview addresses the earlier off-passage answer by checking whether the model's output appears in the retrieved passage. The local release check covers the recorded failure, a valid excerpt, and the no-match question. The hosted app link points to the existing deployment.
+[Audit issue](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-observed-issue) · [Fix commit](https://github.com/Sathvik-Alla/is373-rag-research/commit/84b129330fe6e3cb4f265c78c32c998aa9bba4d7) · [Technical retry](https://sathvik-alla.github.io/is373-rag-research/evaluation.html#rag-technical-retry)
 
-**Classmate test pending.** Use the two questions in the RAG repository’s Review 4 README section. Record the app version, passage ID or absence, displayed answer or status, and what the classmate understood. Link their issue, the fix, and the retry with the exact same questions. The technical check below is historical release evidence.
+**Classmate test pending.** Use the two questions in the RAG repository’s Review 4 README section. Record the app version, passage ID or absence, displayed answer or status, and what the classmate understood. Link their issue, the resulting fix, and the retry with the exact same questions.
 
 ### RAG Checked Release
 
