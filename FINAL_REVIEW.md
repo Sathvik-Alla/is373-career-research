@@ -1,19 +1,13 @@
-# Final Products review — December 9, 2026
+# Final Products current review
 
-Adds a stable final-products page linking both project articles, live projects and code. The articles explain the reader, employer-informed design, source-to-answer path, recorded peer changes, contribution and limits. Adds final-products navigation and enables checks for codex branches.
+The final portfolio links its portfolio and individual RAG articles, live apps and code. IS117 Project4 and IS373 Studio 2 are separate projects. Linux group contributions link the Review 3 checked-release record.
 
-Validation: both VitePress builds passed; generated portfolio destinations passed local checks; RAG release and SQLite baseline passed. No new live browser model generation was performed.
+The individual RAG now uses source-backed property-graph traversal persisted in browser IndexedDB (custom graph implementation, not Neo4j). The same five development cases cover expected evidence in 5/5 graph cases versus 3/5 keyword cases. Missing-source, changed-version, source-change and conflicting-output tests passed. CI and production builds passed.
 
-Outstanding: genuine peer-review issue links, fresh live demo, and instructor acceptance or completion of the vector/graph requirement. The implemented app uses keyword retrieval. These pages require merge and Pages deployment before the final URL is public.
+[Current release and technical observations](https://sathvik-alla.github.io/is373-rag-research/release.html) distinguish source retrieval from model generation. Direct member and graph-resolved downgrade examples generated HTTP 403. Two other tested model outputs were withheld as incorrect; billing skipped generation. The release record preserves these limits.
 
-## Proposed pull request
+[Portfolio peer issue #6](https://github.com/Sathvik-Alla/is373-career-research/issues/6) and [RAG peer issue #5](https://github.com/Sathvik-Alla/is373-rag-research/issues/5) document earlier Discord feedback, actual fixes and reported retries. Latest-version confirmation from Jakai is pending. Automated checks are not human approval.
 
-Add final submission page and portfolio/RAG project articles
+[Final submission page](https://sathvik-alla.github.io/is373-career-research/final-products.html) · [Demo rehearsal guide](https://sathvik-alla.github.io/is373-career-research/demo-guide.html).
 
-Base: main
-
-Head: codex/final-products
-
-## Publishing status
-
-GitHub access was reauthorized on December 9. Final changes are being published on codex/final-products for review before deployment.
+Pending: Sathvik's timed spoken rehearsal, latest peer follow-up when available, in-class demo and final Canvas submission. Nothing in this record asserts that those human/submission steps are completed.
