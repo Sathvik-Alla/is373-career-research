@@ -92,7 +92,7 @@ const homepageNav = [
 
 export default defineConfig({
   title: 'Sathvik Alla | Portfolio',
-  description: "Sathvik Alla · Three employer postings, two career directions, and work evidence from FastAPI Studio 2.",
+  description: "Sathvik Alla · Entry-level IT and web development portfolio for hiring managers and technical recruiters, with project code, tests and observations.",
   base: '/is373-career-research/',
   srcDir: fileURLToPath(folder),
   vite: { publicDir: fileURLToPath(new URL('../public/', import.meta.url)) },
