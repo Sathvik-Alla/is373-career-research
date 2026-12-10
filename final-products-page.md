@@ -1,5 +1,5 @@
 ---
-title: Final Products — Portfolio and RAG App
+title: Final Products
 ---
 
 # Final Products
@@ -10,6 +10,7 @@ I built a portfolio for a hiring manager or technical recruiter considering me f
 | --- | --- | --- |
 | [Portfolio: research, decisions and changes](portfolio-article.md) | [Portfolio home](index.md) | [Portfolio repository](https://github.com/Sathvik-Alla/is373-career-research) |
 | [Animated Realms Access Guide: source to answer](rag-article.md) | [Ask the guide](https://sathvik-alla.github.io/is373-rag-research/app.html) | [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research) |
+| [Linux Help Assistant: verifying an Ubuntu disk-space answer](linux-help-assistant.md) | [Try Linux Help Assistant](https://sathvik-alla.github.io/is373-linux-help-assistant/) | [Group repository](https://github.com/Sathvik-Alla/is373-linux-help-assistant/tree/main) |
 
 ## Live demonstration
 
