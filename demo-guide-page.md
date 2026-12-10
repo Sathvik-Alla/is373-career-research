@@ -34,7 +34,7 @@ If model loading is slow, explain the first-run download. Keep a dated backup sc
 
 Ask: **After an administrator becomes a member, what status should the existing session see on the next GET /api/admin request?**
 
-“This question needs AR-04 for the role transition and AR-01 for the status. The traversal follows administrator to member to 403. Both citations are required. Removing either source makes the check abstain. The previous keyword retriever found only AR-01. On the same five development questions, expected-evidence coverage changed from 3/5 to 5/5. These are development cases, not general accuracy.”
+“This question needs AR-04 for the role transition and AR-01 for the status. The traversal follows administrator to member to 403. Both citations are required. The graph resolves the role to member and shows the clearer question sent to the model; explain that this resolution is graph logic rather than claiming the model inferred it unaided. Removing either source makes the check abstain. The previous keyword retriever found only AR-01. On the same five development questions, expected-evidence coverage changed from 3/5 to 5/5. These are development cases, not general accuracy.”
 
 “I researched vector and graph alternatives. I chose a small graph because these questions depend on explicit relationships. Storage is IndexedDB with custom graph traversal; I did not deploy Neo4j.”
 
@@ -46,7 +46,7 @@ Ask: **How much does the annual billing plan cost?**
 
 ## 4:15–5:00 — Checks, help and remaining work
 
-Open the current release evaluation and peer issue #5.
+Open the current release evaluation and peer issue #5. The tested dashboard paraphrase and password question retrieved correct graph facts but produced rejected model text; show those limits if asked.
 
 “Checks cover reimport, version changes, source changes, missing relationships, citations and conflicting status outputs. Jakai's earlier retry concerned the keyword version; his new graph retest is still pending. I supplied the project context and observations. Codex assisted implementation, documentation and automated checks. I reviewed the evidence and must explain these decisions myself.”
 
