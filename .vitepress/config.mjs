@@ -65,7 +65,7 @@ mkdirSync(folder, { recursive: true })
 const write = (name, content) => writeFileSync(new URL(`${name}.md`, folder), content)
 write('index', readFileSync(new URL('../site-home.md', import.meta.url), 'utf8'))
 write('contact', readFileSync(new URL('../contact-page.md', import.meta.url), 'utf8'))
-for (const page of ['final-products', 'portfolio-article', 'rag-article']) {
+for (const page of ['final-products', 'portfolio-article', 'rag-article', 'demo-guide']) {
   write(page, readFileSync(new URL(`../${page}-page.md`, import.meta.url), 'utf8'))
 }
 const overview = source.split(/\r?\n### /, 1)[0].replace(/^# .+/, '# Overview')

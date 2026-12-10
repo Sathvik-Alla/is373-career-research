@@ -1,5 +1,7 @@
 # Portfolio and career research
 
+> Archived Plan and checkpoint research: dates, proposed actions and “pending” wording below belong to their original stage. Current status is in the [final portfolio article](https://sathvik-alla.github.io/is373-career-research/portfolio-article.html).
+
 **Changed.** Rechecked three role references, a provisional target and reader, three links from responsibilities to work, and a portfolio outline.
 
 **Checked.** Employer sources and existing project evidence were reviewed on November 16, 2026. See [actual checks](#portfolio-actual-checks).

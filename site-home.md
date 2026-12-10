@@ -46,7 +46,7 @@ This FastAPI app lets members sign up, sign in, and sign out. I checked whether 
 
 **IS373 individual project** · Backend skill: tracing answers to source data
 
-This guide answers questions about account and access rules from five versioned demo notes. I supplied the Studio 2 behavior used to scope the notes. Codex helped implement and check the import, retrieval, and browser model. In the checked release, the member-access question returned HTTP 403 from AR-01, and a billing-price question found no match. Keyword retrieval can miss paraphrases, and the app uses one passage per answer.
+This guide answers questions about account and access rules from five versioned demo notes. I supplied the Studio 2 behavior used to scope the notes. Codex helped implement and check the import, retrieval, and browser model. In the checked release, the member-access question returned HTTP 403 from AR-01, and a billing-price question found no match. The final release uses a source-backed property graph stored in browser IndexedDB; a downgrade question follows AR-04 and AR-01 before model generation. The earlier keyword release remains a documented comparison.
 
 [Open the Access Guide](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Source for the checked answer](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) · [RAG repository](https://github.com/Sathvik-Alla/is373-rag-research)
 
