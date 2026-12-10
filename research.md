@@ -48,6 +48,8 @@ Source access date for all three is November 16, 2026. Role descriptions below a
 
 ### Portfolio decision
 
+**Current final target:** entry-level IT roles involving web development. **Current reader:** a hiring manager or technical recruiter reviewing practical web and IT evidence. This reflects Sathvik's clarified goal; the provisional backend choice below is retained as historical Plan evidence. Employer reliability and documentation responsibilities informed placing code, tests and observations beside claims.
+
 **Provisional target** is early-career backend software engineer, with platform and retrieval work as portfolio themes. The primary reader is a backend hiring manager or technical reviewer who should quickly identify the role, open a code or test artifact, and understand what Sathvik contributed. Public background can list NJIT Information Technology and Salesforce administration/development training as reported. A verified credential or training link is pending.
 
 ### Responsibilities and work evidence

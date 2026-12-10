@@ -1,7 +1,7 @@
 ---
 layout: doc
 sidebar: false
-title: Sathvik Alla | Backend Engineering Portfolio
+title: Sathvik Alla | IT and Web Development Portfolio
 ---
 
 <script setup>
@@ -16,7 +16,9 @@ import { withBase } from 'vitepress'
 
 # Sathvik Alla
 
-I’m an Information Technology student at NJIT targeting **early-career backend software engineering** roles. My projects focus on building APIs, enforcing access rules on the server, and making system behavior easy to verify.
+I’m an Information Technology student at NJIT targeting **entry-level IT roles involving web development**. My projects show HTML, CSS and Bootstrap page design, APIs, server-side access rules, and checks that make application behavior easy to verify.
+
+**Intended reader:** a hiring manager or technical recruiter evaluating my practical web and IT skills.
 
 [Final products and project articles](final-products.md) · [View my projects](#projects) · <a :href="withBase('/Sathvik_Alla_Resume.pdf')">View résumé (PDF)</a>
 
@@ -85,7 +87,7 @@ My contribution included retrieval research, directing publication, source-verif
 
 ## How employer research shaped this portfolio
 
-The Amazon Leo early-career software development posting emphasized reliable services and technical documentation. I put the FastAPI authorization project first and placed the implementation, contract tests, and observed behavior together. A reviewer can follow one requirement from code to evidence. I chose short project summaries with direct links so readers can get to the evidence quickly.
+My recorded Amazon Leo employer research emphasized reliable services and clear technical documentation. I used those responsibilities to guide how I present evidence for my web and IT work. I put the FastAPI authorization project first and placed the implementation, contract tests, and observed behavior together. A reviewer can follow one requirement from code to evidence. I chose short project summaries with direct links so readers can get to the evidence quickly.
 
 <ul class="portfolio-research-links">
   <li><a :href="withBase('/overview.html')"><strong>Overview</strong><span>Research question and project record</span></a></li>
@@ -101,7 +103,7 @@ The Amazon Leo early-career software development posting emphasized reliable ser
 
 ## Contact
 
-If you’d like to talk about a backend engineering opportunity, collaborate on a project, or ask about my work, I’d be glad to hear from you.
+If you’d like to talk about an entry-level IT or web development opportunity, collaborate on a project, or ask about my work, I’d be glad to hear from you.
 
 Message me on LinkedIn to connect, or use the contact form to open an email draft. You can also browse my code and project repositories on GitHub.
 

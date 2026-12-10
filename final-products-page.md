@@ -4,7 +4,7 @@ title: Final Products — Portfolio and RAG App
 
 # Final Products
 
-I built a portfolio for a technical hiring reviewer considering an early-career backend engineer, and an account-access guide that lets a reader inspect the evidence behind an answer.
+I built a portfolio for a hiring manager or technical recruiter considering me for entry-level IT roles involving web development, and an account-access guide that lets a reader inspect the evidence behind an answer.
 
 | Project article | Try the project | Code |
 | --- | --- | --- |

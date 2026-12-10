@@ -1,18 +1,18 @@
 ---
-title: Portfolio — Evidence for a Backend Hiring Reader
+title: Portfolio — Evidence for an IT and Web Hiring Reader
 ---
 
-# Portfolio — Evidence for a Backend Hiring Reader
+# Portfolio — Evidence for an IT and Web Hiring Reader
 
 [Try the portfolio](index.md) · [Code](https://github.com/Sathvik-Alla/is373-career-research) · [Both final products](final-products.md)
 
 ## Problem and intended reader
 
-A technical hiring reviewer needs to identify my target role, find a relevant skill, and inspect work supporting my claim. I target early-career backend software engineering. A project name alone does not demonstrate that I understand server-side access control.
+My intended reader is a hiring manager or technical recruiter evaluating candidates for entry-level IT roles involving web development. They need to identify my goal, find a relevant web or IT skill, and inspect work supporting the claim. A project name alone does not demonstrate that I understand server-side access control.
 
 ## Employer evidence and design decision
 
-My [recorded employer research](employers.md) compares three original postings across forward-deployed and software engineering roles. The recorded Amazon Leo early-career posting emphasized reliable services and technical documentation. I placed the FastAPI authorization project first and put the implementation, contract tests and learner observations beside its claim. This research is historical evidence, not a claim that the vacancy remains open or that I meet every eligibility condition.
+My [recorded employer research](employers.md) compares three original postings across forward-deployed and software engineering roles. The recorded Amazon Leo early-career posting emphasized reliable services and technical documentation. I placed the FastAPI authorization project first and put its code, tests and observations beside the project claim. This lets a hiring manager or recruiter inspect the evidence rather than rely on a project title. The original research compared software engineering roles; I use their reliability and documentation responsibilities as transferable evidence themes for my broader IT/web goal. This research is historical evidence, not a claim that the vacancy remains open or that I meet every eligibility condition.
 
 I compared [two layouts](portfolio.md#layout-options). Short summaries and direct evidence links keep three small case studies easy to scan; dedicated pages allow the final explanations to grow without crowding the introduction.
 

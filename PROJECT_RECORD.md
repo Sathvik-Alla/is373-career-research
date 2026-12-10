@@ -2,6 +2,8 @@
 
 ## Current final status
 
+The current target is **entry-level IT roles involving web development**; the reader is a **hiring manager or technical recruiter**. The earlier backend target and peer reports below remain historical. Recorded employer responsibilities around reliable services and documentation support placing code, tests and observations beside each project claim. Jakai's latest-version retest remains pending until he replies.
+
 The final adds a source-backed property graph stored in browser IndexedDB and compares it with the earlier keyword retriever. [Release and current checks](https://sathvik-alla.github.io/is373-rag-research/release.html). [Portfolio feedback #6](https://github.com/Sathvik-Alla/is373-career-research/issues/6) and [RAG feedback #5](https://github.com/Sathvik-Alla/is373-rag-research/issues/5) transcribe earlier Discord feedback, changes and reported retries; Jakai has not yet retested the newest release. [Final articles and rehearsal](https://sathvik-alla.github.io/is373-career-research/final-products.html). Earlier stage claims below remain dated history, including any superseded planned/pending wording.
 
 Sathvik Alla · Review 4 Improve · Due Thursday, December 10, 2026, at 11:59 p.m. Eastern · [Canvas assignment](https://njit.instructure.com/courses/70733/assignments/769194) · [Workshop guide](https://keithwilliams.org/is373-studio/templates/project-record.html#research-review-index)

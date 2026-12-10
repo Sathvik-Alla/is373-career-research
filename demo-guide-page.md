@@ -10,7 +10,7 @@ title: Individual Demo — Portfolio and Graph RAG
 
 Open the portfolio homepage, then its article.
 
-“My target is early-career backend software engineering. The reader is a technical hiring reviewer. My recorded Amazon Leo research emphasized reliable services and clear technical documentation. I put my FastAPI authorization work first and placed the role tests beside the claim so a reviewer can inspect it.”
+“My target is entry-level IT roles involving web development. My intended reader is a hiring manager or technical recruiter evaluating my practical web and IT skills. My recorded Amazon Leo research emphasized reliable services and clear technical documentation. I put my FastAPI authorization work first and placed its code, tests and observations beside the project claim so a hiring reviewer can inspect the evidence. My IS117 website also shows HTML, CSS and Bootstrap work.”
 
 Open the role tests. Explain visitor 401, member 403, admin 200. Point out that Studio 2 is IS373; the separate Project4 website is IS117.
 
@@ -36,7 +36,7 @@ Ask: **After an administrator becomes a member, what status should the existing 
 
 “This question needs AR-04 for the role transition and AR-01 for the status. The traversal follows administrator to member to 403. Both citations are required. The graph resolves the role to member and shows the clearer question sent to the model; explain that this resolution is graph logic rather than claiming the model inferred it unaided. Removing either source makes the check abstain. The previous keyword retriever found only AR-01. On the same five development questions, expected-evidence coverage changed from 3/5 to 5/5. These are development cases, not general accuracy.”
 
-“I researched vector and graph alternatives. I chose a small graph because these questions depend on explicit relationships. Storage is IndexedDB with custom graph traversal; I did not deploy Neo4j.”
+“I researched vector and graph alternatives. I chose a small graph because these questions depend on explicit relationships. The app uses custom graph traversal over IndexedDB, not Neo4j. In the recorded browser checks, two tested questions generated correct HTTP 403 answers. Two others retrieved the right evidence but produced rejected model text. I distinguish retrieval success from answer accuracy.”
 
 ## 3:30–4:15 — Unsupported question and boundaries
 
