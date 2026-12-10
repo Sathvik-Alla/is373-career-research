@@ -31,7 +31,7 @@ The group change followed [Jakai's Issue #1](https://github.com/Sathvik-Alla/is3
 
 The [individual record](https://github.com/Sathvik-Alla/is373-career-research/blob/main/PROJECT_RECORD.md#portfolio-classmate-review) reports Jakai Fenner's Discord review. Initially he identified the backend target and Studio 2 project but did not name a specific skill or artifact. I added an explicit server-side authorization label and direct role-test link. [Fix commit](https://github.com/Sathvik-Alla/is373-career-research/commit/d38c738f8764bb79d388b6a70a31a99f1570c84b).
 
-On retry, Jakai identified server access control and the role-permission tests. His reply did not report retrying the group-contribution lookup. There is no linked peer-authored GitHub issue yet; that requirement remains outstanding. [Review 4 implementation PR](https://github.com/Sathvik-Alla/is373-career-research/pull/3) is an implementation record, not a peer issue.
+On retry, Jakai identified server access control and the role-permission tests. His reply did not report retrying the group-contribution lookup. [Portfolio peer-feedback issue #6](https://github.com/Sathvik-Alla/is373-career-research/issues/6) now documents this earlier Discord review, fix and retry. It is transcribed by Sathvik with Codex assistance; Jakai has not yet retested the latest final pages. [Review 4 implementation PR](https://github.com/Sathvik-Alla/is373-career-research/pull/3) is an implementation record, not a peer issue.
 
 Earlier checks covered the production build, hosted links, keyboard navigation and user-reported phone readability. [Dated checks and limits](checks.md) preserve what was actually observed. A build does not establish that every external destination remains available.
 

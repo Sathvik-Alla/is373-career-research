@@ -20,6 +20,6 @@ I built a portfolio for a technical hiring reviewer considering an early-career 
 
 ## Review evidence and remaining limits
 
-The articles link the recorded Discord feedback and actual fix commits. A peer-authored GitHub issue is not currently available in either repository. Add a link to a genuine peer-review issue when available; do not substitute an automated audit for a classmate review. The app currently uses keyword retrieval, not vector or graph storage. A fresh live model run is required during the demo; earlier generation results are dated evidence.
+The [portfolio issue #6](https://github.com/Sathvik-Alla/is373-career-research/issues/6) and [RAG issue #5](https://github.com/Sathvik-Alla/is373-rag-research/issues/5) document earlier Discord feedback, fixes and reported retries. They are transcribed records, not new approval from Jakai. His latest-version retest remains pending. The RAG app now uses a source-backed property graph stored in browser IndexedDB, with a keyword comparison and explicit limits. [Current graph release and verification](https://sathvik-alla.github.io/is373-rag-research/release.html).
 
-[Combined individual record](https://github.com/Sathvik-Alla/is373-career-research/blob/main/PROJECT_RECORD.md)
+[Demo script and practice questions](demo-guide.md) · [Combined individual record](https://github.com/Sathvik-Alla/is373-career-research/blob/main/PROJECT_RECORD.md)
