@@ -64,7 +64,7 @@ html{scroll-behavior:smooth}
 .feature .btn{background:#f8f7f2;color:var(--pine)}
 .feature img{border-radius:12px;width:100%}
 .feature a span{display:block;font-size:13px;text-align:right;padding-top:10px}
-.cards{grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;margin-top:32px}
+.cards{grid-template-columns:repeat(2,1fr);gap:20px;align-items:stretch;margin-top:32px}
 .card{border-radius:16px;overflow:hidden;background:white;border:1px solid var(--line);display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:1200/765;border-bottom:1px solid var(--line)}
 .card>div{padding:24px;display:flex;flex-direction:column;flex:1}
