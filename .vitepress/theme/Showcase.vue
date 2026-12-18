@@ -10,7 +10,7 @@ const work=[
 ]
 </script>
 <template>
-<div class="wrap show">
+<div class="wrap show vp-raw">
 <section class="hero">
 <div><span class="kicker">IT &amp; web development</span>
 <h1>Hi, I’m <em>Sathvik Alla.</em></h1>
