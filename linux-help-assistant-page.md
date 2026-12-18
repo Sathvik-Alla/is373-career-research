@@ -4,7 +4,15 @@ An Ubuntu lab student who asks how much space is left near their Downloads folde
 
 [Try the live guide](https://sathvik-alla.github.io/is373-linux-help-assistant/) · [See the code](https://github.com/Sathvik-Alla/is373-linux-help-assistant/tree/main)
 
-![Available space result showing df -h and the Avail column](/linux.jpg)
+![MiniLM matches a question about the signed-in user to whoami in the live Linux Help Assistant](/linux-chat.jpg)
+
+## Inside the updated chat
+
+Try “What is the name of the person logged in?” With AI search enabled, MiniLM matched that question to `whoami` in a browser test. Check the explanation before using it. This command shows the effective username, which can differ from the original login.
+
+The [chat update in PR #16](https://github.com/Sathvik-Alla/is373-linux-help-assistant/pull/16) expands the original disk guide to 36 examples across 18 tasks. Direct matches work immediately. For unfamiliar wording, the browser compares question embeddings and declines uncertain matches. The first AI search downloads a model. The guide displays prewritten examples and never runs a shell command.
+
+Codex helped implement and test this update. The original peer feedback below covers the earlier disk-space guide.
 
 **What to check first.** If the question is about free space, read the Avail column. If it is about the size of the folder itself, use the folder total from du.
 
@@ -20,6 +28,6 @@ Jakai pointed out that `df -h` could leave a beginner guessing which filesystem 
 
 ## 03 — What the checks showed
 
-The hosted guide uses phrase rules to choose between two reviewed, source-linked notes. Our local MiniLM vector experiment had difficulty distinguishing the two disk-space intents. The hosted phrase rules passed 10 of 10 development cases and four checks around measuring versus reclaiming space in the original release. Codex reran those checks and helped assemble the demo evidence. On the hosted guide, “How can I free space on my Linux drive?” returned no matching source, so the student can see where the guide’s evidence ends. [Release evidence and limits](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/FINAL-DEMO.md)
+The original release used phrase rules to choose between two reviewed, source-linked notes. Our local MiniLM vector experiment had difficulty distinguishing the two disk-space intents. The hosted phrase rules passed 10 of 10 development cases and four checks around measuring versus reclaiming space in the original release. Codex reran those checks and helped assemble the demo evidence. In the original walkthrough, “How can I free space on my Linux drive?” returned no matching source, so the student can see where the guide’s evidence ends. [Release evidence and limits](https://github.com/Sathvik-Alla/is373-linux-help-assistant/blob/main/FINAL-DEMO.md)
 
-The local vector prototype and its import tests remain separate from the browser release. The phrase rules can miss unfamiliar wording. The uncoached classmate observation and same-classmate retry are pending.
+The local vector prototype and its import tests remain separate from the browser release. The browser version uses MiniLM independently of that prototype. Similarity can still select an unrelated example. The uncoached classmate observation and same-classmate retry are pending.

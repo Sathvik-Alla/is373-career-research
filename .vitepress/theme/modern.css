@@ -86,3 +86,4 @@ html{scroll-behavior:smooth}
 
 .archive{display:flex;gap:12px 24px;flex-wrap:wrap;padding-bottom:30px;font-size:14px;color:var(--pine);text-decoration:underline;text-underline-offset:4px}
 footer.wrap{padding-bottom:90px}
+.card img{object-fit:cover;object-position:center 40%}
