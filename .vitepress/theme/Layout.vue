@@ -1,4 +1,5 @@
 <script setup>
+import PortfolioChat from './PortfolioChat.vue'
 import {ref} from 'vue'
 import {useData,withBase} from 'vitepress'
 const {frontmatter}=useData()
@@ -17,4 +18,5 @@ const links=[['Home','/'],['Projects','/#projects'],['About','/#about'],['Resear
 <a v-for="item in ['Overview','Employers','Directions','Portfolio','Checks']" :key="item" :href="withBase('/'+item.toLowerCase()+'.html')">{{item==='Portfolio'?'Design decisions':item}}</a>
 </aside>
 <footer class="wrap row"><span>Sathvik Alla · NJIT</span><a href="#main">Back to top ↑</a></footer>
+<PortfolioChat />
 </template>
