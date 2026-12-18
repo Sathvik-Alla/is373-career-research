@@ -91,6 +91,8 @@ const homepageNav = [
 ]
 
 export default defineConfig({
+  appearance: false,
+  head: [['link', { rel: 'icon', href: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"%3E%3Ccircle cx="20" cy="20" r="20" fill="%23153d32"/%3E%3Ctext x="6" y="27" font-size="20" fill="white"%3ESA%3C/text%3E%3C/svg%3E' }]],
   title: 'Sathvik Alla | Portfolio',
   description: "Sathvik Alla · Entry-level IT and web development portfolio for hiring managers and technical recruiters, with project code, tests and observations.",
   base: '/is373-career-research/',

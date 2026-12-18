@@ -4,7 +4,7 @@ title: Final Products
 
 # Final Products
 
-I built a portfolio for a hiring manager or technical recruiter considering me for entry-level IT roles involving web development, and an account-access guide that lets a reader inspect the evidence behind an answer.
+Start with the [portfolio case study](portfolio-article.md) and [Animated Realms Access Guide](rag-article.md) for my individual work. The [Linux Help Assistant](linux-help-assistant.md) covers my team contribution.
 
 | Project article | Try the project | Code |
 | --- | --- | --- |

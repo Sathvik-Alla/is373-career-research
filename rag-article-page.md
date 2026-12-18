@@ -1,22 +1,28 @@
 ---
-title: Access Guide — Graph Retrieval and Source-Backed Answers
+title: Animated Realms Access Guide
 ---
 
-# Access Guide — Graph Retrieval and Source-Backed Answers
+# Animated Realms Access Guide
 
-[Try the graph app](https://sathvik-alla.github.io/is373-rag-research/app.html) · [Current release and checks](https://sathvik-alla.github.io/is373-rag-research/release.html) · [Code](https://github.com/Sathvik-Alla/is373-rag-research) · [Both final products](final-products.md)
+A guide for students maintaining Animated Realms. Ask why an account lost access and trace the answer to the rules the app uses.
 
-## Problem, reader and solution
+[Try application](https://sathvik-alla.github.io/is373-rag-research/app.html) · [View code](https://github.com/Sathvik-Alla/is373-rag-research) · [View evaluation](https://sathvik-alla.github.io/is373-rag-research/release.html) · [Final articles](final-products.md)
 
-A student maintainer needs to distinguish account access rules and verify where an answer came from. Five approved original demo notes describe Studio 2 behavior. The app imports them with metadata, persists a property graph in IndexedDB, traverses source-backed relationships and supplies the retrieved passages to a real browser model. These notes describe a course prototype, not a general security policy.
+## 01 — The problem
 
-## Why I chose graph retrieval
+An administrator becomes a member while still signed in. Can they keep using the admin endpoint? Knowing the session is active only answers half the question. We also need to know when the server checks the current role.
 
-The key relationship question needs two facts: AR-04 establishes that a downgrade takes effect on the next protected request in the same session; AR-01 establishes that the resulting member receives HTTP 403. The earlier keyword app returned only AR-01. Graph traversal explicitly joins administrator → member → 403, retaining source IDs on both edges. Vector similarity could improve paraphrases but would not itself require both facts. The same five development questions produced expected evidence in 3/5 keyword cases and 5/5 graph cases. These questions informed implementation; this is not a general accuracy claim or a model-answer score.
+## 02 — My solution
 
-The [technical research](https://sathvik-alla.github.io/is373-rag-research/comparison.html) compares vectors, graph databases and keyword search. The implementation is a custom property graph over browser IndexedDB object stores, not Neo4j, Cypher or pgvector. This keeps the tiny graph inspectable on GitHub Pages. It provides actual graph storage/traversal; a dedicated database service is not deployed. The parser recognizes a bounded set of account intents and can miss unfamiliar wording or qualifiers.
+I used five versioned notes from Studio 2 to build a guide that shows both the access decision and the evidence behind it. In this example, the next protected request uses the new role. A member gets **HTTP 403**.
 
-## Follow a source through the system
+![The local guide generates HTTP 403 and traces the downgrade through AR-04 and AR-01](/graph.jpg)
+
+*Local browser run with the role downgrade example. The green panel shows the generated text. The path underneath shows the two facts retrieved before generation.*
+
+## 03 — How it works
+
+**Question → Graph retrieval → Source passages → FLAN-T5 Small → Verification → Answer and citations**
 
 | Stage | Concrete evidence |
 | --- | --- |
@@ -27,16 +33,34 @@ The [technical research](https://sathvik-alla.github.io/is373-rag-research/compa
 | Model | FLAN-T5 Small via Transformers.js 3.7.2, q8/WASM, deterministic decoding and 48-token limit. The app displays retrieved path values separately from verified model output. |
 | Citation | Open [AR-01](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-01) and, for the two-step case, [AR-04](https://sathvik-alla.github.io/is373-rag-research/sources.html#ar-04). Follow the original evidence links. |
 
-## Check, change and peer evidence
+## 04 — Why I chose graph retrieval
+
+A keyword search found the member rule but missed when the new role takes effect. Vector search can help with different wording. I chose a small graph because I could require both relationships and show a source for each step.
+
+I implemented the graph with browser IndexedDB and a custom traversal. [Compare the alternatives](https://sathvik-alla.github.io/is373-rag-research/comparison.html).
+
+## 05 — What testing revealed
+
+| Question | Expected | Observed |
+| --- | --- | --- |
+| Member requests the admin endpoint | 403 | Generated HTTP 403 from AR-01 |
+| Admin becomes a member mid-session | 403 on the next request | Generated HTTP 403 using AR-04 and AR-01 |
+| Annual billing price | No supported answer | No billing policy found. Generation skipped. |
+
+Across five development questions, the graph retrieved the expected evidence in **5 of 5** cases and keyword search in **3 of 5**. These questions guided development. The counts measure retrieval only. Some generated answers still failed verification.
+
+## 06 — What changed
 
 Earlier model output included an unsupported phrase despite retrieving the right passage. Review 4 added an excerpt check and clearer source labeling. [Labeling fix](https://github.com/Sathvik-Alla/is373-rag-research/commit/2346fd372dd775c6addedbf2207723713900a25c) · [Peer-feedback issue #5](https://github.com/Sathvik-Alla/is373-rag-research/issues/5).
 
 Jakai's earlier Discord retry identified AR-01-v1-01 and the billing no-match result. The issue transcribes that earlier feedback; it does not claim Jakai authored the issue or approved this graph release. His new-version retest is pending. Technical graph checks cover five question types, missing-source abstention, metadata version updates, source-change rejection, repeat import and rejection of conflicting status excerpts. [Current evaluation](https://sathvik-alla.github.io/is373-rag-research/release.html).
 
-The previous keyword-release live test generated HTTP 403 with a supporting citation and declined annual billing. New graph-release browser observations are recorded separately on the release page, so historical results are not presented as new tests.
+## 07 — Limitations
 
-## Missing evidence, limits and assistance
+The guide covers five notes and recognizes a limited set of questions. Some paraphrases and password questions produced model text that failed verification. The guide withholds that text and leaves the evidence available. The first model download requires a connection and the browser needs IndexedDB. [Release details and limits](https://sathvik-alla.github.io/is373-rag-research/release.html).
 
-Annual billing is unsupported: there is no approved billing policy, price or effective date. The app should explain the missing graph evidence and skip generation. A retrieved path or matching excerpt is not a universal correctness guarantee. The graph is manually curated, model output can fail verification, storage can be cleared, and initial model downloads need network and memory. No model API key is exposed; no paid per-answer API is configured. The model snapshot is not immutable-pinned. Public import/admin endpoints do not exist; publishing notes requires repository access.
+## 08 — My contribution
 
-I supplied Studio 2 context, prior observations and peer reports. Codex assisted graph/storage/model implementation, research, documentation and technical checks. I need to explain the traversal, verify the sources and conduct the live demonstration myself.
+I supplied the Studio 2 behavior, prior observations, project requirements and peer reports. Codex helped implement the graph, browser storage and model integration, run technical checks and document the results.
+
+[Read the portfolio case study](portfolio-article.md) · [Explore the team project](linux-help-assistant.md)
